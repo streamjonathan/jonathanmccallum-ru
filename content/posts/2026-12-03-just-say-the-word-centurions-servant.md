@@ -28,8 +28,8 @@ description: "Иисус сказал: «Иди, и, как ты веровал,
 
 Читайте дальше:
 
+- [Слуга сотника: скажи только слово — Matthew 8:5-13](https://jonathanmccallum-ru.pages.dev/2026/11/24/the-centurions-servant/)
 - [Хананеянка: и псы едят крохи](https://jonathanmccallum-ru.pages.dev/2026/11/24/the-canaanite-woman/)
 - [Царь-Слуга: Он умыл им ноги](https://jonathanmccallum-ru.pages.dev/2026/11/24/the-servant-king/)
 - [Немилосердный должник: много прощено, мало прощает](https://jonathanmccallum-ru.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [Расслабленный через кровлю: его спустили вниз](https://jonathanmccallum-ru.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [Исцелённый прокажённый: хочу, очистись](https://jonathanmccallum-ru.pages.dev/2026/11/24/the-leper-healed/)
